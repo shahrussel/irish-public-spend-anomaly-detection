@@ -1,0 +1,1234 @@
+{
+  "kpis": {
+    "total_tenders": 89734,
+    "awarded_count": 31242,
+    "raw_awarded_eur": 217130939411.89,
+    "total_awarded_eur": 212847139411.89,
+    "single_bid_100k": 3046,
+    "single_bid_500k": 1133,
+    "overruns_cnt": 1864,
+    "benford_mad": 0.0035,
+    "benford_status": "PASS",
+    "ml_anomalies": 330,
+    "date_span": "2013-01 to 2026-09"
+  },
+  "deduplication": {
+    "removed_rows": 11,
+    "removed_eur": 4283800000.0
+  },
+  "award_class_split": {
+    "direct_count": 25970,
+    "direct_eur": 80921329483.26,
+    "framework_count": 5272,
+    "framework_eur": 131925809928.63
+  },
+  "risk_score_distribution": {
+    "Critical": 85,
+    "High": 453,
+    "Medium": 1810,
+    "Low": 28894
+  },
+  "top50_triage": [
+    {
+      "triage_rank": 1,
+      "tender_id": "119011",
+      "contracting_authority": "Health Service Executive (HSE)",
+      "spend_category": "Travel and HR Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Provision of a broad based education programme for advanced nursing and midwifery practice in partnership with Associated Healthcare Providers",
+      "estimated_value_eur": 1400000.0,
+      "awarded_value_eur": 42000000.0,
+      "ratio": 30.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6684,
+      "composite_risk_score": 98.6,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 30.0x; IsolationForest Outlier; High-value materiality"
+    },
+    {
+      "triage_rank": 2,
+      "tender_id": "7399245",
+      "contracting_authority": "Iarnr\u00f3d Eireann-Irish Rail",
+      "spend_category": "Minor Building Works and Civils",
+      "award_class": "Direct Contract Award",
+      "tender_name": "9615 Coarse aggregate for sleeper manufacture",
+      "estimated_value_eur": 2250000.0,
+      "awarded_value_eur": 15000000.0,
+      "ratio": 6.67,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6566,
+      "composite_risk_score": 98.2,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 6.7x; IsolationForest Outlier; High-value materiality"
+    },
+    {
+      "triage_rank": 3,
+      "tender_id": "2013648",
+      "contracting_authority": "Children's Health Ireland (CHI)",
+      "spend_category": "Professional Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Managed Laboratory Service to CHI - Histopathology",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 2200000.0,
+      "ratio": 2200000.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.657,
+      "composite_risk_score": 97.3,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 2200000.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 4,
+      "tender_id": "2579749",
+      "contracting_authority": "Children's Health Ireland (CHI)",
+      "spend_category": "Medical and Diagnostic Equipment and Supplies",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Managed Laboratory Service for Children's Health Ireland (CHI) - Microbiology Equipment and Middleware",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 2030000.0,
+      "ratio": 2030000.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6515,
+      "composite_risk_score": 97.1,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 2030000.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 5,
+      "tender_id": "2561283",
+      "contracting_authority": "Department of Defence",
+      "spend_category": "Minor Building Works and Civils",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Design, Supply and Erection of One (1) Re-deployable Hangar System at Custume Barracks, Athlone, Co Roscommon",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 1277798.09,
+      "ratio": 1277798.09,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6713,
+      "composite_risk_score": 97.1,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 1277798.1x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 6,
+      "tender_id": "7126919",
+      "contracting_authority": "Carlow County Council",
+      "spend_category": "Minor Building Works and Civils",
+      "award_class": "Direct Contract Award",
+      "tender_name": "NAT-25-2455 - RFT Removal Transportation and disposal of Litter Street Cleaning Residues and Fly Tipped Material in skips from various locations in County Carlow",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 500000.0,
+      "ratio": 500000.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6426,
+      "composite_risk_score": 95.6,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 500000.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 7,
+      "tender_id": "4597590",
+      "contracting_authority": "Department of Foreign Affairs and Trade/An Roinn Gn\u00f3tha\u00ed Eachtracha agus Tr\u00e1d\u00e1la",
+      "spend_category": "Facilities Management, Maintenance",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Provision of Cleaning Services for the Irish Permanent Representation to the EU, Brussels",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 540000.0,
+      "ratio": 540000.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6399,
+      "composite_risk_score": 95.4,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 540000.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 8,
+      "tender_id": "5079772",
+      "contracting_authority": "An Garda S\u00edoch\u00e1na",
+      "spend_category": "Fleet / Plant",
+      "award_class": "Direct Contract Award",
+      "tender_name": "T.013/2025 - Request for Tenders for the Provision of a Complete Maintenance Service for a DHC-6 Twin Otter Guardian 400 Fixed Wing Aircraft",
+      "estimated_value_eur": 4000000.0,
+      "awarded_value_eur": 10000000.0,
+      "ratio": 2.5,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6222,
+      "composite_risk_score": 95.0,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 2.5x; IsolationForest Outlier; High-value materiality"
+    },
+    {
+      "triage_rank": 9,
+      "tender_id": "126607",
+      "contracting_authority": "Irish Defence Forces",
+      "spend_category": "Defence",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Operational Space Satellite Segment (Response Deadline 29/11/17)",
+      "estimated_value_eur": 1500000.0,
+      "awarded_value_eur": 15000000.0,
+      "ratio": 10.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6062,
+      "composite_risk_score": 93.6,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 10.0x; IsolationForest Outlier; High-value materiality"
+    },
+    {
+      "triage_rank": 10,
+      "tender_id": "3294053",
+      "contracting_authority": "Houses of the Oireachtas Service",
+      "spend_category": "Veterinary & Farming",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Request for Tenders for the Supply of Ambient Food products to the Houses of the Oireachtas Catering Facilities",
+      "estimated_value_eur": 1900000.0,
+      "awarded_value_eur": 13300000.0,
+      "ratio": 7.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5943,
+      "composite_risk_score": 92.5,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 7.0x; IsolationForest Outlier; High-value materiality"
+    },
+    {
+      "triage_rank": 11,
+      "tender_id": "158624",
+      "contracting_authority": "South Dublin County Council",
+      "spend_category": "Information and Communication Technology, and Office Equipment",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Park Pavilion Access Control & Booking System",
+      "estimated_value_eur": 300000.0,
+      "awarded_value_eur": 4000000.0,
+      "ratio": 13.33,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5988,
+      "composite_risk_score": 92.4,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 13.3x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 12,
+      "tender_id": "153145",
+      "contracting_authority": "Tourism Ireland CLG",
+      "spend_category": "Managed Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Provision of A Global Managed Payroll Service Solution including Associated Services",
+      "estimated_value_eur": 115000.0,
+      "awarded_value_eur": 800000.0,
+      "ratio": 6.96,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5844,
+      "composite_risk_score": 90.3,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 7.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 13,
+      "tender_id": "128968",
+      "contracting_authority": "Munster Technological University",
+      "spend_category": "Information and Communication Technology, and Office Equipment",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Cyber Security Managed Services",
+      "estimated_value_eur": 400000.0,
+      "awarded_value_eur": 3000000.0,
+      "ratio": 7.5,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5754,
+      "composite_risk_score": 90.0,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 7.5x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 14,
+      "tender_id": "2259134",
+      "contracting_authority": "Health Service Executive (HSE)",
+      "spend_category": "Travel and HR Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Tender for the Provision of Shuttle Bus Service to/from University Hospital Limerick",
+      "estimated_value_eur": 100000.0,
+      "awarded_value_eur": 1217000.0,
+      "ratio": 12.17,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5781,
+      "composite_risk_score": 89.9,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 12.2x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 15,
+      "tender_id": "3938930",
+      "contracting_authority": "Health Service Executive (HSE)",
+      "spend_category": "Medical and Diagnostic Equipment and Supplies",
+      "award_class": "Direct Contract Award",
+      "tender_name": "HSE 24182 - Provision of Quality and Compliance consultancy to National Organ Procurement Service at Organ Donation Transplant Ireland",
+      "estimated_value_eur": 240000.0,
+      "awarded_value_eur": 2152800.0,
+      "ratio": 8.97,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5737,
+      "composite_risk_score": 89.7,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 9.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 16,
+      "tender_id": "3006094",
+      "contracting_authority": "Office of Public Works (OPW)",
+      "spend_category": "Information and Communication Technology, and Office Equipment",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Renewal of existing 210 Mail Manager licenses with Maintenance.",
+      "estimated_value_eur": 110000.0,
+      "awarded_value_eur": 1100000.0,
+      "ratio": 10.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5736,
+      "composite_risk_score": 89.4,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 10.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 17,
+      "tender_id": "2584593",
+      "contracting_authority": "Department of Defence",
+      "spend_category": "Managed Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Department of Defence Request for In-House Digitisation Service",
+      "estimated_value_eur": 75000.0,
+      "awarded_value_eur": 612500.0,
+      "ratio": 8.17,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5759,
+      "composite_risk_score": 89.4,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 8.2x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 18,
+      "tender_id": "8021430",
+      "contracting_authority": "Sligo County Council",
+      "spend_category": "Information and Communication Technology, and Office Equipment",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Facilitation and Development of Connexus Project for Sligo County Council.",
+      "estimated_value_eur": 73171.0,
+      "awarded_value_eur": 654770.0,
+      "ratio": 8.95,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5656,
+      "composite_risk_score": 88.4,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 8.9x"
+    },
+    {
+      "triage_rank": 19,
+      "tender_id": "216306",
+      "contracting_authority": "Beaumont Hospital",
+      "spend_category": "Uncategorised Spend",
+      "award_class": "Framework Ceiling",
+      "tender_name": "The Provision of a Managed and Non-Managed Laundry Service",
+      "estimated_value_eur": 8500000.0,
+      "awarded_value_eur": 20922592.0,
+      "ratio": 2.46,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5458,
+      "composite_risk_score": 88.0,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 2.5x; High-value materiality"
+    },
+    {
+      "triage_rank": 20,
+      "tender_id": "3079263",
+      "contracting_authority": "Louth and Meath Education and Training Board 1384",
+      "spend_category": "Facilities Management, Maintenance",
+      "award_class": "Direct Contract Award",
+      "tender_name": "2023/59 CFT for the Provision of Concessionary Catering Services to Enfield Community College",
+      "estimated_value_eur": 100000.0,
+      "awarded_value_eur": 750000.0,
+      "ratio": 7.5,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5601,
+      "composite_risk_score": 88.0,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 7.5x"
+    },
+    {
+      "triage_rank": 21,
+      "tender_id": "4022605",
+      "contracting_authority": "Mayo County Council",
+      "spend_category": "Fleet / Plant",
+      "award_class": "Direct Contract Award",
+      "tender_name": "PUBLIC LIGHTING MAINTENANCE SERVICES CONTRACT",
+      "estimated_value_eur": 1988000.0,
+      "awarded_value_eur": 6999964.0,
+      "ratio": 3.52,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5409,
+      "composite_risk_score": 87.1,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 3.5x"
+    },
+    {
+      "triage_rank": 22,
+      "tender_id": "214354",
+      "contracting_authority": "Department of Climate Energy and the Environment",
+      "spend_category": "Minor Building Works and Civils",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Inshore survey fleet maintenance and management",
+      "estimated_value_eur": 1000000.0,
+      "awarded_value_eur": 4000000.0,
+      "ratio": 4.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5402,
+      "composite_risk_score": 86.8,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 4.0x"
+    },
+    {
+      "triage_rank": 23,
+      "tender_id": "86843",
+      "contracting_authority": "City of Dublin Education and Training Board",
+      "spend_category": "Facilities Management, Maintenance",
+      "award_class": "Framework Ceiling",
+      "tender_name": "Framework agreement for Cleaning Services for CDETB",
+      "estimated_value_eur": 130000.0,
+      "awarded_value_eur": 1000000.0,
+      "ratio": 7.69,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5469,
+      "composite_risk_score": 86.8,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 7.7x"
+    },
+    {
+      "triage_rank": 24,
+      "tender_id": "3487323",
+      "contracting_authority": "The Coombe Hospital",
+      "spend_category": "Minor Building Works and Civils",
+      "award_class": "Direct Contract Award",
+      "tender_name": "The Coombe Hospital: Passive Fire Works",
+      "estimated_value_eur": 2150000.0,
+      "awarded_value_eur": 5927104.95,
+      "ratio": 2.76,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5377,
+      "composite_risk_score": 86.7,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 2.8x"
+    },
+    {
+      "triage_rank": 25,
+      "tender_id": "3774379",
+      "contracting_authority": "Maynooth University",
+      "spend_category": "Laboratory, Diagnostics and Equipment",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Chromatography System",
+      "estimated_value_eur": 100000.0,
+      "awarded_value_eur": 830000.0,
+      "ratio": 8.3,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5446,
+      "composite_risk_score": 86.5,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 8.3x"
+    },
+    {
+      "triage_rank": 26,
+      "tender_id": "4381899",
+      "contracting_authority": "Office of Public Works (OPW)",
+      "spend_category": "Minor Building Works and Civils",
+      "award_class": "Direct Contract Award",
+      "tender_name": "National Centre for Research and Reconciliation - Ground Investigation Works",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 254840.0,
+      "ratio": 254840.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6674,
+      "composite_risk_score": 86.4,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac100k; Overrun 254840.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 27,
+      "tender_id": "239139",
+      "contracting_authority": "Louth County Council",
+      "spend_category": "Fleet / Plant",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Louth County Council Fleet Maintenance Framework 2023",
+      "estimated_value_eur": 3000000.0,
+      "awarded_value_eur": 11750170.0,
+      "ratio": 3.92,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5304,
+      "composite_risk_score": 86.3,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 3.9x; High-value materiality"
+    },
+    {
+      "triage_rank": 28,
+      "tender_id": "4806313",
+      "contracting_authority": "Maynooth University",
+      "spend_category": "Travel and HR Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Moodle Integration to improve student engagement and attainment",
+      "estimated_value_eur": 600000.0,
+      "awarded_value_eur": 1500000.0,
+      "ratio": 2.5,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5389,
+      "composite_risk_score": 86.2,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 2.5x"
+    },
+    {
+      "triage_rank": 29,
+      "tender_id": "3994377",
+      "contracting_authority": "Stewarts Care Ltd.",
+      "spend_category": "Information and Communication Technology, and Office Equipment",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Stewarts Care RfT for ICT and Print Managed Services",
+      "estimated_value_eur": 300000.0,
+      "awarded_value_eur": 1596094.0,
+      "ratio": 5.32,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5358,
+      "composite_risk_score": 86.0,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 5.3x"
+    },
+    {
+      "triage_rank": 30,
+      "tender_id": "7568553",
+      "contracting_authority": "Children's Health Ireland (CHI)",
+      "spend_category": "Medical and Diagnostic Equipment and Supplies",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Supply, implementation and support of PCR-based CFTR variant testing assays",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 400000.0,
+      "ratio": 400000.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6475,
+      "composite_risk_score": 86.0,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac100k; Overrun 400000.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 31,
+      "tender_id": "2206594",
+      "contracting_authority": "Children's Health Ireland (CHI)",
+      "spend_category": "Medical Professional Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Provision of Paediatric Oximetry and TOSCA Home Testing for Children's Health Ireland (CHI)",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 206000.0,
+      "ratio": 206000.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6497,
+      "composite_risk_score": 85.9,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac100k; Overrun 206000.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 32,
+      "tender_id": "7280593",
+      "contracting_authority": "Office of Public Works (OPW)",
+      "spend_category": "Professional Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Resident Mechanical and Electrical Engineering Services - Portlaoise Garda Divisional Headquarters",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 181125.0,
+      "ratio": 181125.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6506,
+      "composite_risk_score": 85.9,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac100k; Overrun 181125.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 33,
+      "tender_id": "3009945",
+      "contracting_authority": "Children's Health Ireland (CHI)",
+      "spend_category": "Medical and Diagnostic Equipment and Supplies",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Balance/Gait Training System - VR Treadmill for Children's Health Ireland (CHI)",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 129500.0,
+      "ratio": 129500.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6512,
+      "composite_risk_score": 85.8,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac100k; Overrun 129500.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 34,
+      "tender_id": "6330510",
+      "contracting_authority": "Office of Public Works (OPW)",
+      "spend_category": "Professional Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Civil and Structural Resident Engineering Services for the Macroom Garda Divisional Headquarters, Gurteenroe, Macroom, Co. Cork.",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 424224.0,
+      "ratio": 424224.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6444,
+      "composite_risk_score": 85.7,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac100k; Overrun 424224.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 35,
+      "tender_id": "7415717",
+      "contracting_authority": "Office of Public Works (OPW)",
+      "spend_category": "Professional Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "National Concert Hall Complex Redevelopment - Cathodic Protection Specialist Designer",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 203910.0,
+      "ratio": 203910.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6462,
+      "composite_risk_score": 85.6,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac100k; Overrun 203910.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 36,
+      "tender_id": "2006373",
+      "contracting_authority": "Children's Health Ireland (CHI)",
+      "spend_category": "Information and Communication Technology, and Office Equipment",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Agile Software tool for Children's Health Ireland (CHI)",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 194733.0,
+      "ratio": 194733.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6423,
+      "composite_risk_score": 85.2,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac100k; Overrun 194733.0x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 37,
+      "tender_id": "7943577",
+      "contracting_authority": "Department of Defence",
+      "spend_category": "Professional Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Engineer Led Multi-Disciplinary Consultancy Services (Work Stages (ii) - (v)) for Upgrade of the Ferry Pier in Rerrin, Bere Island, Co. Cork",
+      "estimated_value_eur": 1.0,
+      "awarded_value_eur": 115862.5,
+      "ratio": 115862.5,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.6448,
+      "composite_risk_score": 85.2,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac100k; Overrun 115862.5x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 38,
+      "tender_id": "155677",
+      "contracting_authority": "Office of Public Works (OPW)",
+      "spend_category": "Professional Services",
+      "award_class": "Framework Ceiling",
+      "tender_name": "Consulting Service for Mechanical and Electrical Engineering Design of Building Services",
+      "estimated_value_eur": 4000000.0,
+      "awarded_value_eur": 12000000.0,
+      "ratio": 3.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5161,
+      "composite_risk_score": 85.0,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 3.0x; High-value materiality"
+    },
+    {
+      "triage_rank": 39,
+      "tender_id": "91394",
+      "contracting_authority": "Local Government Management Agency",
+      "spend_category": "Information and Communication Technology, and Office Equipment",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Tender for the Provision of Development Services for Roads Related ICT Systems for Irish Local Authorities",
+      "estimated_value_eur": 1000000.0,
+      "awarded_value_eur": 4000000.0,
+      "ratio": 4.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5191,
+      "composite_risk_score": 84.8,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 4.0x"
+    },
+    {
+      "triage_rank": 40,
+      "tender_id": "3764104",
+      "contracting_authority": "Health Service Executive (HSE)",
+      "spend_category": "Medical and Diagnostic Equipment and Supplies",
+      "award_class": "Direct Contract Award",
+      "tender_name": "National Contract for the Provision and Support of a Home Peritoneal Dialysis Service",
+      "estimated_value_eur": 49000000.0,
+      "awarded_value_eur": 82121968.0,
+      "ratio": 1.68,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5841,
+      "composite_risk_score": 84.3,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 1.68x; IsolationForest Outlier; High-value materiality"
+    },
+    {
+      "triage_rank": 41,
+      "tender_id": "3813037",
+      "contracting_authority": "Environmental Protection Agency",
+      "spend_category": "Managed Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "The Provision of Facilities Management Services at Six EPA Sites for a maximum duration of four (4) years.",
+      "estimated_value_eur": 1450000.0,
+      "awarded_value_eur": 4864162.16,
+      "ratio": 3.35,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5085,
+      "composite_risk_score": 83.9,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 3.4x"
+    },
+    {
+      "triage_rank": 42,
+      "tender_id": "214821",
+      "contracting_authority": "National Standards Authority of Ireland (NSAI)",
+      "spend_category": "Professional Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "NSAI - ESDM Automotive Approvals Service",
+      "estimated_value_eur": 500000.0,
+      "awarded_value_eur": 2000000.0,
+      "ratio": 4.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5113,
+      "composite_risk_score": 83.8,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 4.0x"
+    },
+    {
+      "triage_rank": 43,
+      "tender_id": "3980076",
+      "contracting_authority": "The Rehab Group",
+      "spend_category": "Minor Building Works and Civils",
+      "award_class": "Direct Contract Award",
+      "tender_name": "CfT for the internal and external refubishment works to Caritas College, Ballyfermot",
+      "estimated_value_eur": 2500000.0,
+      "awarded_value_eur": 5467871.52,
+      "ratio": 2.19,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5047,
+      "composite_risk_score": 83.6,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 2.2x"
+    },
+    {
+      "triage_rank": 44,
+      "tender_id": "109293",
+      "contracting_authority": "Irish Blood Transfusion Service",
+      "spend_category": "Travel and HR Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "The Irish Blood Transfusion Service tests approximately 145,000 donations per annum.  One of the criteria required for the issue of a blood component is the collection and long term storage of a",
+      "estimated_value_eur": 2600000.0,
+      "awarded_value_eur": 4500000.0,
+      "ratio": 1.73,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5868,
+      "composite_risk_score": 83.3,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 1.73x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 45,
+      "tender_id": "4837186",
+      "contracting_authority": "Office of Public Works (OPW)",
+      "spend_category": "Facilities Management, Maintenance",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Provision of Caf\u00e9 Services at Ionad an Bhlascaoid/ The Blasket Centre, D\u00fan Chaoin, Co Kerry, V92 TH73",
+      "estimated_value_eur": 300000.0,
+      "awarded_value_eur": 1200000.0,
+      "ratio": 4.0,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5064,
+      "composite_risk_score": 83.1,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 4.0x"
+    },
+    {
+      "triage_rank": 46,
+      "tender_id": "1837673",
+      "contracting_authority": "St James's Hospital",
+      "spend_category": "Laboratory, Diagnostics and Equipment",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Invitation to tender (ITT) for the Provision of a Hydrogen Peroxide Vapour (HPV) System",
+      "estimated_value_eur": 150000.0,
+      "awarded_value_eur": 567559.0,
+      "ratio": 3.78,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.507,
+      "composite_risk_score": 82.8,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 3.8x"
+    },
+    {
+      "triage_rank": 47,
+      "tender_id": "91752",
+      "contracting_authority": "Department of Education and Youth",
+      "spend_category": "Information and Communication Technology, and Office Equipment",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Expert Assistance to Advise and Assist with Setting Up of a Payroll Shared Services Centre and the Transition of the Operational Elements of Payroll Processes to that Centre for the ETB Sector (1)",
+      "estimated_value_eur": 134001.0,
+      "awarded_value_eur": 550000.0,
+      "ratio": 4.1,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.4984,
+      "composite_risk_score": 82.0,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 4.1x"
+    },
+    {
+      "triage_rank": 48,
+      "tender_id": "209736",
+      "contracting_authority": "Health Service Executive (HSE)",
+      "spend_category": "Managed Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "Data Subject Notification",
+      "estimated_value_eur": 1000000.0,
+      "awarded_value_eur": 2935255.0,
+      "ratio": 2.94,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.4859,
+      "composite_risk_score": 81.5,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 2.9x"
+    },
+    {
+      "triage_rank": 49,
+      "tender_id": "180396",
+      "contracting_authority": "Education Procurement Service (EPS)",
+      "spend_category": "Information and Communication Technology, and Office Equipment",
+      "award_class": "Direct Contract Award",
+      "tender_name": "BDB088C RFT for the Provision of a Library Services Platform & Reading List Management System for Dublin City University",
+      "estimated_value_eur": 220000.0,
+      "awarded_value_eur": 475000.0,
+      "ratio": 2.16,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.5925,
+      "composite_risk_score": 80.8,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac100k; Overrun 2.2x; IsolationForest Outlier"
+    },
+    {
+      "triage_rank": 50,
+      "tender_id": "133336",
+      "contracting_authority": "Kerry County Council",
+      "spend_category": "Professional Services",
+      "award_class": "Direct Contract Award",
+      "tender_name": "N69 Listowel Bypass Proposed Road Development - Engineering Consultancy Services for Phases 5,6 & 7",
+      "estimated_value_eur": 650000.0,
+      "awarded_value_eur": 1999406.55,
+      "ratio": 3.08,
+      "bids_received": 1.0,
+      "ml_anomaly_score": 0.4791,
+      "composite_risk_score": 80.7,
+      "risk_tier": "Critical",
+      "primary_risk_drivers": "Single-bidder >= \u20ac500k; Overrun 3.1x"
+    }
+  ],
+  "top_authorities": [
+    {
+      "contracting_authority": "Uisce \u00c9ireann",
+      "awarded_value_eur": 37733599895.73
+    },
+    {
+      "contracting_authority": "The Office of Government Procurement",
+      "awarded_value_eur": 25685370491.5832
+    },
+    {
+      "contracting_authority": "Gas Networks Ireland",
+      "awarded_value_eur": 19336453410.68
+    },
+    {
+      "contracting_authority": "Health Service Executive (HSE)",
+      "awarded_value_eur": 17572919367.82
+    },
+    {
+      "contracting_authority": "Department of Education and Youth",
+      "awarded_value_eur": 17155226382.49
+    },
+    {
+      "contracting_authority": "National Transport Authority",
+      "awarded_value_eur": 9662531910.23
+    },
+    {
+      "contracting_authority": "Iarnr\u00f3d Eireann-Irish Rail",
+      "awarded_value_eur": 6932318463.0901
+    },
+    {
+      "contracting_authority": "Dublin City Council",
+      "awarded_value_eur": 5936601325.6
+    },
+    {
+      "contracting_authority": "Transport Infrastructure Ireland (TII)",
+      "awarded_value_eur": 4976318524.55
+    },
+    {
+      "contracting_authority": "Department of Climate Energy and the Environment",
+      "awarded_value_eur": 3235424353.23
+    }
+  ],
+  "single_bid_cats": [
+    {
+      "spend_category": "Uncategorised Spend",
+      "awarded_eur": 1648319804.04,
+      "awards": 79,
+      "bids_known": 69,
+      "single_bids": 31,
+      "single_bid_rate_pct": 44.9
+    },
+    {
+      "spend_category": "Laboratory, Diagnostics and Equipment",
+      "awarded_eur": 2277425023.27,
+      "awards": 649,
+      "bids_known": 608,
+      "single_bids": 192,
+      "single_bid_rate_pct": 31.6
+    },
+    {
+      "spend_category": "Travel and HR Services",
+      "awarded_eur": 6353735244.57,
+      "awards": 1138,
+      "bids_known": 979,
+      "single_bids": 295,
+      "single_bid_rate_pct": 30.1
+    },
+    {
+      "spend_category": "Defence",
+      "awarded_eur": 703902332.8,
+      "awards": 227,
+      "bids_known": 201,
+      "single_bids": 59,
+      "single_bid_rate_pct": 29.4
+    },
+    {
+      "spend_category": "Veterinary & Farming",
+      "awarded_eur": 1166501840.72,
+      "awards": 491,
+      "bids_known": 435,
+      "single_bids": 123,
+      "single_bid_rate_pct": 28.3
+    },
+    {
+      "spend_category": "Medical Professional Services",
+      "awarded_eur": 1945299810.12,
+      "awards": 274,
+      "bids_known": 243,
+      "single_bids": 67,
+      "single_bid_rate_pct": 27.6
+    },
+    {
+      "spend_category": "Utilities",
+      "awarded_eur": 5446251554.62,
+      "awards": 186,
+      "bids_known": 156,
+      "single_bids": 42,
+      "single_bid_rate_pct": 26.9
+    },
+    {
+      "spend_category": "Medical and Diagnostic Equipment and Supplies",
+      "awarded_eur": 3731578749.98,
+      "awards": 455,
+      "bids_known": 381,
+      "single_bids": 99,
+      "single_bid_rate_pct": 26.0
+    },
+    {
+      "spend_category": "Fleet / Plant",
+      "awarded_eur": 9303279723.32,
+      "awards": 2067,
+      "bids_known": 1863,
+      "single_bids": 478,
+      "single_bid_rate_pct": 25.7
+    },
+    {
+      "spend_category": "Facilities Management, Maintenance",
+      "awarded_eur": 17992966785.97,
+      "awards": 2971,
+      "bids_known": 2789,
+      "single_bids": 658,
+      "single_bid_rate_pct": 23.6
+    }
+  ],
+  "controls": [
+    {
+      "control_id": "P01",
+      "dimension": "Uniqueness",
+      "check_name": "Duplicate Tender ID rows (multi-lot/updates)",
+      "finding_value": 244.0,
+      "status": "WARN",
+      "audit_note": "Multiple awards/lots can share a Tender ID"
+    },
+    {
+      "control_id": "P02",
+      "dimension": "Completeness",
+      "check_name": "Missing Contracting Authority",
+      "finding_value": 33.0,
+      "status": "WARN",
+      "audit_note": "Key accountability field"
+    },
+    {
+      "control_id": "P03",
+      "dimension": "Completeness",
+      "check_name": "Award published without Awarded Value (\u20ac)",
+      "finding_value": 16443.0,
+      "status": "FAIL",
+      "audit_note": "Disclosure completeness gap"
+    },
+    {
+      "control_id": "P04",
+      "dimension": "Completeness",
+      "check_name": "Award published without Supplier name",
+      "finding_value": 7789.0,
+      "status": "FAIL",
+      "audit_note": "Beneficiary transparency gap"
+    },
+    {
+      "control_id": "P05",
+      "dimension": "Competition",
+      "check_name": "Single-bidder awards >= \u20ac100k (bids=1)",
+      "finding_value": 3046.0,
+      "status": "FAIL",
+      "audit_note": "1,133 are >= \u20ac500k"
+    },
+    {
+      "control_id": "P06",
+      "dimension": "Cost Control",
+      "check_name": "Awarded > 1.25x Estimated Value",
+      "finding_value": 1864.0,
+      "status": "FAIL",
+      "audit_note": "Review estimate accuracy / scope creep"
+    },
+    {
+      "control_id": "P07",
+      "dimension": "Data Entry",
+      "check_name": "Awarded < 0.25x Estimated Value",
+      "finding_value": 1078.0,
+      "status": "WARN",
+      "audit_note": "Potential unit/lot mismatch or savings"
+    },
+    {
+      "control_id": "P08",
+      "dimension": "Process",
+      "check_name": "OJEU notice window < 10 days",
+      "finding_value": 69.0,
+      "status": "WARN",
+      "audit_note": "Urgent/accelerated procedure check"
+    },
+    {
+      "control_id": "P09",
+      "dimension": "Range Check",
+      "check_name": "Invalid contract duration (<=0 or >240 mo)",
+      "finding_value": 6685.0,
+      "status": "WARN",
+      "audit_note": "Data entry hygiene"
+    },
+    {
+      "control_id": "P10",
+      "dimension": "Cancellation",
+      "check_name": "Cancelled high-value tenders (>= \u20ac1M)",
+      "finding_value": 787.0,
+      "status": "WARN",
+      "audit_note": "Re-tender / planning risk"
+    },
+    {
+      "control_id": "P11",
+      "dimension": "Forensic",
+      "check_name": "Benford's Law first-digit test (Direct Awards \u20ac)",
+      "finding_value": 0.0019,
+      "status": "PASS",
+      "audit_note": "Direct MAD=0.0019 (Close Conformity); Framework MAD=0.0122"
+    },
+    {
+      "control_id": "P12",
+      "dimension": "ML Outlier",
+      "check_name": "IsolationForest anomalies (2% flag rate)",
+      "finding_value": 330.0,
+      "status": "WARN",
+      "audit_note": "Top statistical outliers fed into 0-100 composite risk score"
+    },
+    {
+      "control_id": "P13",
+      "dimension": "Deduplication",
+      "check_name": "Cross-platform EUS->ED migration duplicates",
+      "finding_value": 11.0,
+      "status": "WARN",
+      "audit_note": "Removed \u20ac4.28B double-counted ceilings before aggregation"
+    }
+  ],
+  "benford": [
+    {
+      "digit": 1,
+      "obs_pct": 29.49,
+      "exp_pct": 30.1
+    },
+    {
+      "digit": 2,
+      "obs_pct": 18.39,
+      "exp_pct": 17.61
+    },
+    {
+      "digit": 3,
+      "obs_pct": 12.29,
+      "exp_pct": 12.49
+    },
+    {
+      "digit": 4,
+      "obs_pct": 9.94,
+      "exp_pct": 9.69
+    },
+    {
+      "digit": 5,
+      "obs_pct": 8.32,
+      "exp_pct": 7.92
+    },
+    {
+      "digit": 6,
+      "obs_pct": 6.8,
+      "exp_pct": 6.69
+    },
+    {
+      "digit": 7,
+      "obs_pct": 5.68,
+      "exp_pct": 5.8
+    },
+    {
+      "digit": 8,
+      "obs_pct": 5.17,
+      "exp_pct": 5.12
+    },
+    {
+      "digit": 9,
+      "obs_pct": 3.93,
+      "exp_pct": 4.58
+    }
+  ],
+  "benford_direct": {
+    "n": 25970,
+    "mad": 0.0019,
+    "chi2": 18.0,
+    "p_value": 0.021097948141743025,
+    "status": "PASS",
+    "conformity": "Close Conformity",
+    "digits": [
+      {
+        "digit": 1,
+        "obs_pct": 29.82,
+        "exp_pct": 30.1
+      },
+      {
+        "digit": 2,
+        "obs_pct": 18.04,
+        "exp_pct": 17.61
+      },
+      {
+        "digit": 3,
+        "obs_pct": 12.51,
+        "exp_pct": 12.49
+      },
+      {
+        "digit": 4,
+        "obs_pct": 9.89,
+        "exp_pct": 9.69
+      },
+      {
+        "digit": 5,
+        "obs_pct": 7.96,
+        "exp_pct": 7.92
+      },
+      {
+        "digit": 6,
+        "obs_pct": 6.84,
+        "exp_pct": 6.69
+      },
+      {
+        "digit": 7,
+        "obs_pct": 5.73,
+        "exp_pct": 5.8
+      },
+      {
+        "digit": 8,
+        "obs_pct": 5.11,
+        "exp_pct": 5.12
+      },
+      {
+        "digit": 9,
+        "obs_pct": 4.11,
+        "exp_pct": 4.58
+      }
+    ]
+  },
+  "benford_framework": {
+    "n": 5272,
+    "mad": 0.0122,
+    "chi2": 96.6,
+    "p_value": 2.1209917001199958e-17,
+    "status": "WARN",
+    "conformity": "Marginally Acceptable",
+    "digits": [
+      {
+        "digit": 1,
+        "obs_pct": 27.88,
+        "exp_pct": 30.1
+      },
+      {
+        "digit": 2,
+        "obs_pct": 20.07,
+        "exp_pct": 17.61
+      },
+      {
+        "digit": 3,
+        "obs_pct": 11.17,
+        "exp_pct": 12.49
+      },
+      {
+        "digit": 4,
+        "obs_pct": 10.2,
+        "exp_pct": 9.69
+      },
+      {
+        "digit": 5,
+        "obs_pct": 10.11,
+        "exp_pct": 7.92
+      },
+      {
+        "digit": 6,
+        "obs_pct": 6.58,
+        "exp_pct": 6.69
+      },
+      {
+        "digit": 7,
+        "obs_pct": 5.46,
+        "exp_pct": 5.8
+      },
+      {
+        "digit": 8,
+        "obs_pct": 5.46,
+        "exp_pct": 5.12
+      },
+      {
+        "digit": 9,
+        "obs_pct": 3.05,
+        "exp_pct": 4.58
+      }
+    ]
+  },
+  "schema_drift_events": [
+    {
+      "source": "Public_Procurement_Opendata_Dataset.csv",
+      "severity": "INFO",
+      "drift_type": "unexpected_extra_columns",
+      "details": "Extra columns ignored: ['Name of Client Contracting Authority', 'Agreement Owner', 'Additional CPV Codes on CFT', 'Evaluation Type', 'TED CAN Link', 'Source']"
+    },
+    {
+      "source": "ogp_minicomp_2024_q3.csv",
+      "severity": "WARN",
+      "drift_type": "known_alias_remapped",
+      "details": "Renamed 'ContractAwardConfirmedDate' -> 'Contract Award Confirmed Date'"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+control_id,dimension,check_name,finding_value,status,audit_note
+P01,Uniqueness,Duplicate Tender ID rows (multi-lot/updates),244.0,WARN,Multiple awards/lots can share a Tender ID
+P02,Completeness,Missing Contracting Authority,33.0,WARN,Key accountability field
+P03,Completeness,Award published without Awarded Value (€),16443.0,FAIL,Disclosure completeness gap
+P04,Completeness,Award published without Supplier name,7789.0,FAIL,Beneficiary transparency gap
+P05,Competition,Single-bidder awards >= €100k (bids=1),3046.0,FAIL,"1,133 are >= €500k"
+P06,Cost Control,Awarded > 1.25x Estimated Value,1864.0,FAIL,Review estimate accuracy / scope creep
+P07,Data Entry,Awarded < 0.25x Estimated Value,1078.0,WARN,Potential unit/lot mismatch or savings
+P08,Process,OJEU notice window < 10 days,69.0,WARN,Urgent/accelerated procedure check
+P09,Range Check,Invalid contract duration (<=0 or >240 mo),6685.0,WARN,Data entry hygiene
+P10,Cancellation,Cancelled high-value tenders (>= €1M),787.0,WARN,Re-tender / planning risk
+P11,Forensic,Benford's Law first-digit test (Direct Awards €),0.0019,PASS,Direct MAD=0.0019 (Close Conformity); Framework MAD=0.0122
+P12,ML Outlier,IsolationForest anomalies (2% flag rate),330.0,WARN,Top statistical outliers fed into 0-100 composite risk score
+P13,Deduplication,Cross-platform EUS->ED migration duplicates,11.0,WARN,Removed €4.28B double-counted ceilings before aggregation

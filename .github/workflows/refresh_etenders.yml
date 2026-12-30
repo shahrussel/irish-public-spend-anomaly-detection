@@ -1,0 +1,79 @@
+name: Refresh Irish OGP eTenders Audit
+
+on:
+  schedule:
+    # Run on the 1st of every month at 06:00 UTC
+    - cron: "0 6 1 * *"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "scripts/**"
+      - "sql/**"
+      - "tests/**"
+      - "data/raw/**"
+
+jobs:
+  audit-pipeline:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run OGP eTenders Forensic Audit Pipeline
+        run: |
+          uv run --python 3.12 \
+            --with pandas \
+            --with numpy \
+            --with scikit-learn \
+            --with scipy \
+            --with matplotlib \
+            --with openpyxl \
+            python3 scripts/run_procurement_audit.py
+
+      - name: Run Automated Audit & Schema-Drift Guardrail Tests
+        run: |
+          uv run --python 3.12 \
+            --with pandas \
+            --with numpy \
+            --with scikit-learn \
+            --with scipy \
+            --with matplotlib \
+            --with openpyxl \
+            python3 tests/test_project5.py
+
+      - name: Surface Schema-Drift Events Summary
+        run: |
+          python3 -c '
+          import json
+          sm = json.load(open("reports/summary_metrics.json"))
+          events = sm.get("schema_drift_events", [])
+          print(f"Schema drift events logged: {len(events)}")
+          for e in events:
+              print(f"  - [{e[\"severity\"]}] {e[\"source\"]}: {e[\"drift_type\"]} — {e[\"details\"]}")
+          print(f"Platform migration dups removed: {sm[\"deduplication\"][\"removed_rows\"]} (€{sm[\"deduplication\"][\"removed_eur\"]/1e9:.2f}B)")
+          '
+
+      - name: Upload Audit Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ogp-etenders-audit-outputs
+          path: |
+            reports/irish_procurement_audit.xlsx
+            reports/summary_metrics.json
+            reports/audit_findings.md
+            reports/audit_disposition_log.csv
+            reports/exceptions/
+            dashboard/index.html
+          retention-days: 30

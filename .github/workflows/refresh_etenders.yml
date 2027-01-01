@@ -1,16 +1,7 @@
 name: Refresh Irish OGP eTenders Audit
 
 on:
-  schedule:
-    # Run on the 1st of every month at 06:00 UTC
-    - cron: "0 6 1 * *"
   workflow_dispatch:
-  pull_request:
-    paths:
-      - "scripts/**"
-      - "sql/**"
-      - "tests/**"
-      - "data/raw/**"
 
 jobs:
   audit-pipeline:
@@ -31,7 +22,18 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check for raw OGP eTenders dataset
+        id: check_raw
+        run: |
+          if [ -f data/raw/Public_Procurement_Opendata_Dataset.csv ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "Raw dataset not committed (gitignored in data/raw/*); skipping pipeline run."
+          fi
+
       - name: Run OGP eTenders Forensic Audit Pipeline
+        if: steps.check_raw.outputs.present == 'true'
         run: |
           uv run --python 3.12 \
             --with pandas \
@@ -43,6 +45,7 @@ jobs:
             python3 scripts/run_procurement_audit.py
 
       - name: Run Automated Audit & Schema-Drift Guardrail Tests
+        if: steps.check_raw.outputs.present == 'true'
         run: |
           uv run --python 3.12 \
             --with pandas \
@@ -54,6 +57,7 @@ jobs:
             python3 tests/test_project5.py
 
       - name: Surface Schema-Drift Events Summary
+        if: steps.check_raw.outputs.present == 'true'
         run: |
           python3 -c '
           import json
@@ -66,6 +70,7 @@ jobs:
           '
 
       - name: Upload Audit Artifacts
+        if: steps.check_raw.outputs.present == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: ogp-etenders-audit-outputs
